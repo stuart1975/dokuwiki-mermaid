@@ -175,7 +175,7 @@ class action_plugin_mermaid extends \dokuwiki\Extension\ActionPlugin
         global $ACT;
 
          // only load mermaid if it is needed
-        if ('edit'!=$ACT  &&  !$this->pageIncludesMermaid()) {
+        if ('edit' != ($ACT ?? '') && !$this->pageIncludesMermaid()) {
             return;
         }
 
